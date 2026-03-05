@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caltrab | Cálculos Trabalhistas, Avaliações e Contingenciamento</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com">
+    <style>
+        @import url('https://fonts.googleapis.com');
+        body { font-family: 'Inter', sans-serif; }
+        .bg-caltrab-dark { background-color: #1a1a1a; }
+        .text-caltrab-yellow { color: #f2c12e; }
+        .bg-caltrab-yellow { background-color: #f2c12e; }
+        .border-caltrab-yellow { border-color: #f2c12e; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- Header -->
+    <nav class="bg-caltrab-dark shadow-lg sticky top-0 z-50 py-3">
+        <div class="container mx-auto px-6 flex justify-between items-center">
+            <div class="flex items-center">
+                <!-- Espaço para o seu Logo -->
+                <div class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-caltrab-yellow rounded flex items-center justify-center">
+                        <i class="fas fa-file-signature text-caltrab-dark text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-white tracking-tight">Caltrab</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="text-gray-300 hover:text-caltrab-yellow transition">Início</a>
+                <a href="#servicos" class="text-gray-300 hover:text-caltrab-yellow transition">Serviços</a>
+                <a href="#contato" class="bg-caltrab-yellow text-black px-5 py-2 rounded font-bold hover:bg-yellow-500 transition text-sm">FALE CONOSCO</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="bg-caltrab-dark text-white py-24 px-6 border-b border-gray-800">
+        <div class="container mx-auto flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-3/5 text-center md:text-left">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                    Cálculos Trabalhistas, <br>
+                    <span class="text-caltrab-yellow">Avaliações e Contingenciamento</span>
+                </h1>
+                <p class="text-xl mb-10 text-gray-400 max-w-2xl">
+                    Precisão técnica e suporte especializado para processos judiciais e gestão de passivo trabalhista.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#contato" class="bg-caltrab-yellow text-black px-10 py-4 rounded font-bold text-lg hover:shadow-[0_0_20px_rgba(242,193,46,0.3)] transition">Solicitar Orçamento</a>
+                    <a href="tel:11934990302" class="border border-gray-600 px-10 py-4 rounded font-bold text-lg hover:bg-gray-800 transition">Ligar agora</a>
+                </div>
+            </div>
+            <div class="md:w-2/5 flex justify-center">
+                <!-- Representação visual do logo -->
+                <div class="relative p-12 border-2 border-dashed border-gray-700 rounded-3xl">
+                    <i class="fas fa-pencil-alt text-caltrab-yellow text-9xl transform -rotate-12"></i>
+                    <i class="fas fa-file-alt text-white text-9xl absolute top-8 left-8 opacity-20"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="servicos" class="py-24 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Nossa Expertise</h2>
+                <div class="w-20 h-1 bg-caltrab-yellow mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white p-10 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <i class="fas fa-calculator text-4xl text-caltrab-yellow mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 group-hover:text-blue-900 transition">Cálculos Trabalhistas</h3>
+                    <p class="text-gray-600 leading-relaxed">Liquidação de sentença, cálculos iniciais e apuração de verbas com total precisão técnica.</p>
+                </div>
+                <div class="bg-white p-10 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <i class="fas fa-chart-pie text-4xl text-caltrab-yellow mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 group-hover:text-blue-900 transition">Avaliações</h3>
+                    <p class="text-gray-600 leading-relaxed">Pareceres técnicos fundamentados para suporte em decisões estratégicas e processuais.</p>
+                </div>
+                <div class="bg-white p-10 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <i class="fas fa-shield-alt text-4xl text-caltrab-yellow mb-6"></i>
+                    <h3 class="text-xl font-bold mb-4 group-hover:text-blue-900 transition">Contingenciamento</h3>
+                    <p class="text-gray-600 leading-relaxed">Análise de risco e mensuração de passivo trabalhista para empresas e departamentos jurídicos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="py-24 bg-caltrab-dark text-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-6xl mx-auto flex flex-col md:flex-row gap-16">
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-8 italic">Vamos conversar?</h2>
+                    <p class="text-gray-400 mb-12 text-lg">Estamos localizados em Itapevi/SP e atendemos toda a região com agilidade e compromisso.</p>
+                    
+                    <div class="space-y-8">
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 rounded-full border border-caltrab-yellow flex items-center justify-center">
+                                <i class="fas fa-phone text-caltrab-yellow"></i>
+                            </div>
+                            <span class="text-xl">(11) 93499-0302</span>
+                        </div>
+                        <div class="flex items-center gap-6">
+                            <div class="w-12 h-12 rounded-full border border-caltrab-yellow flex items-center justify-center">
+                                <i class="fas fa-envelope text-caltrab-yellow"></i>
+                            </div>
+                            <span class="text-xl">caltrab.pericias@gmail.com</span>
+                        </div>
+                        <div class="flex items-start gap-6">
+                            <div class="w-12 h-12 rounded-full border border-caltrab-yellow flex items-center justify-center shrink-0">
+                                <i class="fas fa-map-marker-alt text-caltrab-yellow"></i>
+                            </div>
+                            <span class="text-xl">Rua Ubarana, 292 - Alto da Colina<br>Itapevi/SP - CEP 06694-140</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 bg-white rounded-3xl p-10 text-gray-900">
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-bold mb-2 uppercase text-gray-500">Nome Completo</label>
+                            <input type="text" class="w-full border-b-2 border-gray-200 focus:border-caltrab-yellow outline-none py-2 transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2 uppercase text-gray-500">E-mail</label>
+                            <input type="email" class="w-full border-b-2 border-gray-200 focus:border-caltrab-yellow outline-none py-2 transition">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2 uppercase text-gray-500">Sua Mensagem</label>
+                            <textarea rows="4" class="w-full border-b-2 border-gray-200 focus:border-caltrab-yellow outline-none py-2 transition resize-none"></textarea>
+                        </div>
+                        <button class="w-full bg-caltrab-dark text-white py-4 rounded-xl font-bold hover:bg-black transition uppercase tracking-widest">Enviar Solicitação</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-12 text-center border-t border-gray-900">
+        <p class="text-gray-500 text-sm">© 2024 Caltrab Perícias. Itapevi - São Paulo.</p>
+        <div class="mt-4 flex justify-center gap-6 text-gray-400">
+            <i class="fab fa-instagram hover:text-caltrab-yellow cursor-pointer"></i>
+            <i class="fab fa-linkedin hover:text-caltrab-yellow cursor-pointer"></i>
+            <i class="fab fa-whatsapp hover:text-caltrab-yellow cursor-pointer"></i>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me" target="_blank" class="fixed bottom-8 right-8 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center shadow-[0_0_20px_rgba(34,197,94,0.4)] hover:scale-110 transition-all z-50">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+</body>
+</html>
